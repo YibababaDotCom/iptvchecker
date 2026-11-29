@@ -55,6 +55,7 @@ CGTN,https://english-livetx.cgtn.com/hls/yypdyyctzb_hd.m3u8
 CGTN_Documentary,https://amg00405-rakutentv-cgtndocumentary-rakuten-0ql8j.amagi.tv/master.m3u8
 CGTN_Documentary,https://english-livebkali.cgtn.com/live/doccgtn.m3u8
 CGTN_Spanish,https://amg01314-cgtn-amg01314c3-rakuten-uk-1318.playouts.now.amagi.tv/cgtn-es-rakuten/playlist.m3u8
+CINEMAXMOREMAX,http://23.237.104.106:8080/USA_MOREMAX/index.m3u8
 Circle,https://circle-samsung.amagi.tv/playlist.m3u8
 CityNewsCalgary,https://citynewsregional.akamaized.net/hls/live/1024053/Regional_Live_8/master.m3u8
 CityNewsToronto,https://citynewsregional.akamaized.net/hls/live/1024052/Regional_Live_7/master.m3u8
@@ -99,7 +100,6 @@ FX1,https://fxtvhls.wns.live/hls/stream.m3u8
 FX2,https://toonixhls.wns.live/hls/stream.m3u8
 Game+,https://a-cdn.klowdtv.com/live2/fntsy_720p/chunks.m3u8
 Gameshow_Network,https://a-cdn.klowdtv.com/live2/gsn_720p/playlist.m3u8
-GB_News,https://amg01076-lightning-amg01076c7-lg-gb-2019.playouts.now.amagi.tv/playlist/amg01076-lightning-gbnews-lggb/playlist.m3u8
 gettv,https://53b950eaf1ae4b1aaabf8f402d7a372a.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-1074-GETTV-LG_US/playlist.m3u8
 Global_News,https://live.corusdigitaldev.com/groupd/live/49a91e7f-1023-430f-8d66-561055f3d0f7/live.isml/master.m3u8
 Glory_Kickboxing,https://6f972d29.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0dsb3J5S2lja2JveGluZ19ITFM/playlist.m3u8
@@ -127,7 +127,6 @@ LOVE_NATURE,https://aegis-cloudfront-1.tubi.video/6d6d0f24-8445-4b4c-bdf6-44f9e3
 MBC3,https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-3-usa/5d58265a862a476dc7f97694addb5ded/index.m3u8
 MBC_Bollywood,https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-bollywood/546eb40d7dcf9a209255dd2496903764/index.m3u8
 MBC_Korea,https://5c3639aa99149.streamlock.net/live_TV/tv/playlist.m3u8
-MiamiTV,https://59ec5453559f0.streamlock.net/miamitv/smil:WEB/playlist.m3u8
 Miramax_Movie,https://linear-798.frequency.stream/mt/plex/798/hls/master/playlist.m3u8
 MLB,https://d1yqxv6gx128ca.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-mmpgjr4zitcp0/playlist.m3u8
 MotorVision,https://stream.ads.ottera.tv/playlist.m3u8?network_id=535
@@ -170,7 +169,6 @@ Poker_Night_in_America,https://d2njbreu8qyfxo.cloudfront.net/scheduler/scheduleM
 Racer,https://amg00378-mavtv-amg00378c2-rakuten-us-1048.playouts.now.amagi.tv/playlist/amg00378-mavtvfast-motorsportsnetwork-rakutenus/playlist.m3u8
 RaiNews24Italy,https://rainews2-live.akamaized.net/hls/live/598327/rainews2/rainews2/rainews_1800/chunklist.m3u8
 Rai_Italy,https://wzstreaming.rai.it/TVlive/smil:liveStream.smil/chunklist_b978000_slita.m3u8
-RakutenFamilyMoviesUK,https://e3207568b726401995c25670faaf32e4.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6203/master.m3u8
 RakutenViki,https://dce1408e0efa4bc4b6ca1366c56911fb.mediatailor.us-east-1.amazonaws.com/v1/master/04fd913bb278d8775298c26fdca9d9841f37601f/Plex_RakutenViki/playlist.m3u8
 RealMadridTV,https://rmtv.akamaized.net/hls/live/2043154/rmtv-en-web/bitrate_3.m3u8
 RealWild,https://lds-realwild-rakuten.amagi.tv/playlist.m3u8
@@ -235,6 +233,7 @@ WarnerTV,https://cdn4.skygo.mn/live/disk1/Warner/HLSv3-FTA/Warner.m3u8
 WASABI_Cartoon,https://amg01796-amg01796c3-rakuten-uk-2555.playouts.now.amagi.tv/playlist/amg01796-fastmediafast-wasabii-rakutenuk/playlist.m3u8
 WeatherNation,https://d2ferbiwcx1539.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-8zd06wicndthf-ssai-prd/WNNationalSamsung/WNNationalSamsung.m3u8
 WeatherSpy,https://d12gab6t5iutxf.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-5f9kx6t1zhw2i/playlist.m3u8
+WestSicilyTV,https://64b16f23efbee.streamlock.net/westsicilytv/westsicilytv/playlist.m3u8
 WhiplashCinema,https://cdn.whiplash.cc/whiplash-cinema/index.m3u8
 WildEarth,https://wildearth-plex.amagi.tv/master.m3u8
 WildEarth,https://wildearth-plex.amagi.tv/masterR1080p.m3u8
