@@ -39,7 +39,6 @@ BBC_TopGear,https://amg00793-amg00793c50-rakuten-es-8130.playouts.now.amagi.tv/p
 BBC_TWO,https://streamer.nexyl.uk/69ef899e-8ca9-4537-9f1a-fe8b4216afbb.m3u8
 BeinSportsXTRA,https://bein-esp-xumo.amagi.tv/playlistR720P.m3u8
 BeinSportsXTRA,https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8
-BEK,https://cdn3.wowza.com/5/ZWQ1K2NYTmpFbGsr/BEK-WOWZA-1/smil:BEKPRIMEW.smil/playlist.m3u8
 Bigtime,https://103f01c3ff79408e83c9212f8a374ecc.mediatailor.us-east-1.amazonaws.com/v1/master/0fb304b2320b25f067414d481a779b77db81760d/RakutenTV-eu_BjgtjmeDarmoweFilmy/playlist.m3u8
 Bloomberg_Asia,https://www.bloomberg.com/media-manifest/streams/asia.m3u8
 Bloomberg_Originals,https://e96a7526.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0Jsb29tYmVyZ09yaWdpbmFsc19ITFM/playlist.m3u8
@@ -125,7 +124,6 @@ MBC_Korea,https://5c3639aa99149.streamlock.net/live_TV/tv/playlist.m3u8
 MiamiTV,https://59ec5453559f0.streamlock.net/miamitv/smil:WEB/playlist.m3u8
 Miramax_Movie,https://linear-798.frequency.stream/mt/plex/798/hls/master/playlist.m3u8
 MLB,https://d1yqxv6gx128ca.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-mmpgjr4zitcp0/playlist.m3u8
-MotorVision,https://stream.ads.ottera.tv/playlist.m3u8?network_id=535
 MovieBox,https://cdn4.skygo.mn/live/disk1/Moviebox/HLS-FTA/Moviebox.m3u8
 MovieMusic,https://lotus.stingray.com/manifest/cmusic-cme004-montreal/samsungtvplus/dee3e3af-2706-3e77-a952-91b99f6d1819/5711200/manifest.m3u8
 MOVIESPHERE,https://moviesphereuk-samsunguk.amagi.tv/playlist.m3u8
