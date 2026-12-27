@@ -80,6 +80,7 @@ FIFA+,https://e3be9ac5.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/
 FNX,https://castus-vod-dev.s3.amazonaws.com/vod_clients/kvcr/live/ch1/video.m3u8
 FoxWeather,https://247wlive.foxweather.com/stream/index.m3u8
 FOX_News,https://radiovid.foxnews.com/hls/live/661547/RADIOVID/index.m3u8
+FOX_Weather,https://distro001-gb-hls1-prd.delivery.skycdp.com/easel_cdn/ngrp:weather_loop.stream_all/playlist.m3u8
 FRANCE24,https://amg00106-amg00106c1-rakuten-uk-4654.playouts.now.amagi.tv/playlist/amg00106-france24fast-france24-rakutenuk/playlist.m3u8
 France24Arabic,https://live.france24.com/hls/live/2037222/F24_AR_HI_HLS/master_2300.m3u8
 France24English,https://live.france24.com/hls/live/2037218/F24_EN_HI_HLS/master_2300.m3u8
@@ -95,6 +96,7 @@ FunRoads,https://a-cdn.klowdtv.com/live3/funroads_720p/playlist.m3u8
 FX2,https://toonixhls.wns.live/hls/stream.m3u8
 Game+,https://a-cdn.klowdtv.com/live2/fntsy_720p/chunks.m3u8
 Gameshow_Network,https://a-cdn.klowdtv.com/live2/gsn_720p/playlist.m3u8
+GB_News,https://amg01076-lightning-amg01076c7-lg-gb-2019.playouts.now.amagi.tv/playlist/amg01076-lightning-gbnews-lggb/playlist.m3u8
 gettv,https://53b950eaf1ae4b1aaabf8f402d7a372a.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-1074-GETTV-LG_US/playlist.m3u8
 Global_News,https://live.corusdigitaldev.com/groupd/live/49a91e7f-1023-430f-8d66-561055f3d0f7/live.isml/master.m3u8
 Glory_Kickboxing,https://6f972d29.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0dsb3J5S2lja2JveGluZ19ITFM/playlist.m3u8
